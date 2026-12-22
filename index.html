@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冷媒管與排水 3D 示意</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+         background: #f3f2ef; color: #222; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: #666; margin: 0 0 24px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  a.card { display: block; text-decoration: none; color: inherit; background: #fff;
+           border: 1px solid #ddd; border-radius: 10px; padding: 18px 20px;
+           transition: border-color .15s, box-shadow .15s; }
+  a.card:hover, a.card:focus { border-color: #2b6cd9; box-shadow: 0 2px 10px rgba(0,0,0,.08); outline: none; }
+  .no { font-size: 13px; color: #888; }
+  .name { font-size: 20px; font-weight: bold; margin: 4px 0 6px; }
+  .tag { display: inline-block; font-size: 12px; color: #b5531b; border: 1px solid #e3b79c;
+         border-radius: 4px; padding: 1px 6px; margin-left: 6px; vertical-align: middle; }
+  .desc { font-size: 14px; color: #555; line-height: 1.5; }
+  .go { margin-top: 10px; font-size: 14px; color: #2b6cd9; }
+  .help { margin-top: 28px; background: #fff; border: 1px solid #ddd; border-radius: 10px;
+          padding: 16px 20px; font-size: 14px; line-height: 1.8; color: #444; }
+  .help h2 { font-size: 16px; margin: 0 0 6px; color: #222; }
+  .legend span { display: inline-block; margin-right: 14px; white-space: nowrap; }
+  .sw { display: inline-block; width: 22px; height: 6px; border-radius: 3px; vertical-align: middle; margin-right: 5px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>冷媒管與排水 3D 示意</h1>
+  <p class="sub">各房間冷氣的冷媒管、排水管走法。點下方房間開啟 3D 畫面；一打開就看得到管線，
+    需要時再勾選顯示天花板或封板。單位 cm。</p>
+
+  <div class="grid">
+    <a class="card" href="livingroom.html">
+      <div class="no">1</div>
+      <div class="name">客廳</div>
+      <div class="desc">冷氣、窗簾盒內的冷媒管與排水管</div>
+      <div class="go">開啟 3D →</div>
+    </a>
+    <a class="card" href="dining.html">
+      <div class="no">2</div>
+      <div class="name">餐廳</div>
+      <div class="desc">冷氣冷媒管與排水管走向</div>
+      <div class="go">開啟 3D →</div>
+    </a>
+    <a class="card" href="front-bedroom.html">
+      <div class="no">3</div>
+      <div class="name">前臥室<span class="tag">右樑假樑方案</span></div>
+      <div class="desc">前臥冷媒管、排水管，以及穿過本室的客廳冷媒管</div>
+      <div class="go">開啟 3D →</div>
+    </a>
+    <a class="card" href="back-bedroom.html">
+      <div class="no">4</div>
+      <div class="name">後臥室</div>
+      <div class="desc">冷氣冷媒管與排水管走向</div>
+      <div class="go">開啟 3D →</div>
+    </a>
+  </div>
+
+  <div class="help">
+    <h2>操作方式</h2>
+    電腦：滑鼠拖曳轉頭、滾輪拉近拉遠；WASD／方向鍵走動；R／F 眼高升降。<br>
+    手機／平板：單指拖曳轉頭（建議用電腦看比較清楚）。<br>
+    左上面板可拉「眼高」，勾選「顯示天花板」「顯示…封板」看完工狀態。
+    <div class="legend" style="margin-top:6px">
+      <span><i class="sw" style="background:#d9822b"></i>冷媒管</span>
+      <span><i class="sw" style="background:#2b6cd9"></i>排水管</span>
+      <span><i class="sw" style="background:#b07ad0"></i>客廳冷媒管（前臥室內）</span>
+    </div>
+  </div>
+</main>
+</body>
+</html>
